@@ -37,7 +37,7 @@ Phase 1：Rust 网络基础
 ## 当前课程（Current Lesson）
 
 ```text
-01_workspace
+02_tokio_runtime
 ```
 
 ---
@@ -45,7 +45,7 @@ Phase 1：Rust 网络基础
 ## 最新 Commit（Latest Commit）
 
 ```text
-lesson01:init workspace
+lesson01:init workspace Completed
 ```
 
 ---
@@ -54,19 +54,19 @@ lesson01:init workspace
 
 > 每次开始新的学习之前，仅需查看本章节即可快速恢复整个项目上下文。
 
-| 项目 | 当前状态 |
-|------|-----------|
-| Current Phase | Phase 1 |
-| Current Lesson | 01_workspace |
-| Current Version | v0.1.0 |
-| Latest Commit | lesson01:init workspace |
-| 最近完成 | 项目初始化 |
-| 当前目标 | 创建 Cargo Workspace |
-| Architecture Status | ✅ Stable |
-| Build Status | ⏳ Not Started |
-| Refactor Required | No |
-| Open Issues | None |
-| Next Lesson | 02_tokio_runtime |
+| 项目 | 当前状态                         |
+|------|------------------------------|
+| Current Phase | Phase 1                      |
+| Current Lesson | 02_tokio_runtime             |
+| Current Version | v0.1.0                       |
+| Latest Commit | lesson01:init workspace Completed |
+| 最近完成 | 项目初始化                        |
+| 当前目标 | tokio_runtime                |
+| Architecture Status | ✅ Stable                     |
+| Build Status | ⏳ Not Started                |
+| Refactor Required | No                           |
+| Open Issues | None                         |
+| Next Lesson | 03_tcp_listener             |
 
 ---
 
@@ -74,10 +74,10 @@ lesson01:init workspace
 
 ## Phase 1：Rust 网络基础
 
-| Lesson | Status |
-|----------|------------|
-| 01_workspace | Planning |
-| 02_tokio_runtime | Planning |
+| Lesson | Status   |
+|----------|----------|
+| 01_workspace | Completed     |
+| 02_tokio_runtime | Developing  |
 | 03_tcp_listener | Planning |
 | 04_tcp_stream | Planning |
 | 05_async_split | Planning |
