@@ -5,4 +5,8 @@ members = [
     "crates/client",
     "crates/common",
     "crates/server",
+    "examples/lesson02_tokio_runtime",
 ]
+
+[workspace.dependencies]
+tokio = { version = "1.53.0", features = ["full"] }
